@@ -1,0 +1,51 @@
+:root {
+    --brand: #1f3a68;
+    --brand-light: #2e5599;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.navbar { padding-top: 14px; padding-bottom: 14px; }
+
+.brand-text {
+    color: var(--brand);
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: -0.01em;
+}
+
+.btn-primary {
+    background-color: var(--brand);
+    border-color: var(--brand);
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background-color: var(--brand-light);
+    border-color: var(--brand-light);
+}
+
+.btn-outline-primary {
+    color: var(--brand);
+    border-color: var(--brand);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--brand);
+    border-color: var(--brand);
+}
+
+.card-title { color: var(--brand); }
+
+#findResult {
+    background: #f6f8fa;
+    border-radius: 4px;
+    padding: 12px;
+    min-height: 40px;
+    color: #333;
+    white-space: pre-wrap;
+}
+
+.table { font-size: 14px; }
+.table thead th { font-size: 12px; text-transform: uppercase; color: #666; letter-spacing: 0.04em; }
